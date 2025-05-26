@@ -25,3 +25,5 @@ draft-wilton-netconf-yang-push-lite.xml
 package-lock.json
 report.xml
 !requirements.txt
+.editorconfig
+.DS_Store
