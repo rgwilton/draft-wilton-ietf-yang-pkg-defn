@@ -1,0 +1,59 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-policy-forwarding-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-policy-forwarding-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.222898Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Policy Forwarding YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/policy-forwarding",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-pf-srte",
+              "version": "2019-10-15",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-policy-forwarding",
+              "version": "2024-11-14",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-pf-interfaces",
+                  "version": "2024-11-14",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-pf-forwarding-policies",
+                  "version": "2024-11-14",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-pf-path-groups",
+                  "version": "2024-11-14",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

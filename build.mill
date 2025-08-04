@@ -1,14 +1,14 @@
-//| mill-version: 1.0.0-M1-13-54815e
-//| mill-jvm-version: temurin:21.0.1
+//| mill-version: 1.0.2
+//| mill-jvm-version: temurin:21
 //| mvnDeps:
-//| - uk.org.wilton::ietf-yang-mill-plugin::0.0.2
-//| - uk.org.wilton::yang-pkg-lib:0.0.6
-//| - uk.org.wilton::mill-plugin::0.0.6
+//| - uk.org.wilton::ietf-yang-mill-plugin::0.0.6
+//| - uk.org.wilton::yang-pkg-lib:0.0.11
+//| - uk.org.wilton::yang-pkg-mill-plugin::0.0.11
 package build
 
-import mill._
-import uk.org.wilton.ietf.yang.mill.plugin._
-
+import mill.*
+import uk.org.wilton.ietf.yang.mill.plugin.*
+import uk.org.wilton.plugins.mill.*
 object `package` extends IETF {
   def draft = Task.Source { "draft-wilton-netmod-ietf-yang-pkg-defns.md" }
 
@@ -16,4 +16,102 @@ object `package` extends IETF {
     checkDraftLatest()
     make()
   }
+
+  object OcGitClone extends GitClone {
+    def owner = "openconfig"
+    def repoName = "public"
+    def branchName = "master"
+  }
+
+  trait OcPkgDefn extends PkgDefn {
+    def contact = "TODO: Add contact information"
+    def organization = "OpenConfig"
+
+    def yangFiles(path: os.Path): Seq[os.Path] = 
+      os.walk(path)
+        .filter(os.isFile)
+        .filter(_.ext == "yang")
+  }
+
+  trait OcDirPkgDefn(relPath: os.RelPath, desc: String) extends OcPkgDefn {
+    def name = s"oc-${relPath.last}-pkg"
+    def description = desc
+    def version = "1.0.0"
+    def reference = s"https://github.com/openconfig/public/tree/master/${relPath.toString}"
+    def moduleFiles = Task {
+      val path = OcGitClone.repo().path / "release" / "models" / relPath
+      yangFiles(path)
+    }
+  }
+
+  object OcAclPkg extends OcDirPkgDefn(os.RelPath("acl"), "OpenConfig Access Control List (ACE) YANG Modules")
+  object OcAftPkg extends OcDirPkgDefn(os.RelPath("aft"), "OpenConfig Abstract Forwarding Tables (AFT) YANG Modules")
+  object OcAtePkg extends OcDirPkgDefn(os.RelPath("ate"), "OpenConfig Automated Test Equipment (ATE) YANG Modules")
+  object OcBfdPkg extends OcDirPkgDefn(os.RelPath("bfd"), "OpenConfig Bidirectional Forwarding Detection (BFD) YANG Modules")
+  object OcBgpPkg extends OcDirPkgDefn(os.RelPath("bgp"), "OpenConfig Border Gateway Protocol (BGP) YANG Modules")
+  object OcCatalogPkg extends OcDirPkgDefn(os.RelPath("catalog"), "OpenConfig Catalog YANG Modules")
+  object OcDefinedSetsPkg extends OcDirPkgDefn(os.RelPath("defined-sets"), "OpenConfig Defined Sets YANG Modules")
+  object OcDevicesManifestPkg extends OcDirPkgDefn(os.RelPath("devices-manifest"), "OpenConfig Devices Manifest YANG Modules")
+  object OcEthernetSegmentsPkg extends OcDirPkgDefn(os.RelPath("ethernet-segments"), "OpenConfig Ethernet Segments YANG Modules")
+  object OcExtensionsPkg extends OcDirPkgDefn(os.RelPath("extensions"), "OpenConfig Extensions YANG Modules")
+  object OcFirewallPkg extends OcDirPkgDefn(os.RelPath("firewall"), "OpenConfig Firewall YANG Modules")
+  object OcFlexAlgoPkg extends OcDirPkgDefn(os.RelPath("flex-algo"), "OpenConfig Flexible Algorithm YANG Modules")
+  object OcGnpsiPkg extends OcDirPkgDefn(os.RelPath("gnpsi"), "OpenConfig gNPSI YANG Modules")
+  object OcGnsiPkg extends OcDirPkgDefn(os.RelPath("gnsi"), "OpenConfig gNSI YANG Modules")
+  object OcGribiPkg extends OcDirPkgDefn(os.RelPath("gribi"), "OpenConfig gRIBI YANG Modules")
+  object OcGrpcPkg extends OcDirPkgDefn(os.RelPath("grpc"), "OpenConfig gRPC YANG Modules")
+  object OcInterfacesPkg extends OcDirPkgDefn(os.RelPath("interfaces"), "OpenConfig Interfaces YANG Modules")
+  object OcIsisPkg extends OcDirPkgDefn(os.RelPath("isis"), "OpenConfig IS-IS YANG Modules")
+  object OcKeychainPkg extends OcDirPkgDefn(os.RelPath("keychain"), "OpenConfig Keychain YANG Modules")
+  object OcLacpPkg extends OcDirPkgDefn(os.RelPath("lacp"), "OpenConfig Link Aggregation Control Protocol (LACP) YANG Modules")
+  object OcLldpPkg extends OcDirPkgDefn(os.RelPath("lldp"), "OpenConfig Link Layer Discovery Protocol (LLDP) YANG Modules")
+  object OcLocalRoutingPkg extends OcDirPkgDefn(os.RelPath("local-routing"), "OpenConfig Local Routing YANG Modules")
+  object OcMacsecPkg extends OcDirPkgDefn(os.RelPath("macsec"), "OpenConfig MACsec YANG Modules")
+  object OcMplsPkg extends OcDirPkgDefn(os.RelPath("mpls"), "OpenConfig Multiprotocol Label Switching (MPLS) YANG Modules")
+  object OcMulticastPkg extends OcDirPkgDefn(os.RelPath("multicast"), "OpenConfig Multicast YANG Modules")
+  object OcNetworkInstancePkg extends OcDirPkgDefn(os.RelPath("network-instance"), "OpenConfig Network Instance YANG Modules")
+  object OcOamPkg extends OcDirPkgDefn(os.RelPath("oam"), "OpenConfig Operations, Administration, and Maintenance (OAM) YANG Modules")
+  object OcOpenflowPkg extends OcDirPkgDefn(os.RelPath("openflow"), "OpenConfig OpenFlow YANG Modules")
+  object OcOpticalTransportPkg extends OcDirPkgDefn(os.RelPath("optical-transport"), "OpenConfig Optical Transport YANG Modules")
+  object OcOspfPkg extends OcDirPkgDefn(os.RelPath("ospf"), "OpenConfig Open Shortest Path First (OSPF) YANG Modules")
+  object OcP4rtPkg extends OcDirPkgDefn(os.RelPath("p4rt"), "OpenConfig P4 Runtime YANG Modules")
+  object OcPcepPkg extends OcDirPkgDefn(os.RelPath("pcep"), "OpenConfig Path Computation Element Communication Protocol (PCEP) YANG Modules")
+  object OcPlatformPkg extends OcDirPkgDefn(os.RelPath("platform"), "OpenConfig Platform YANG Modules")
+  object OcPolicyPkg extends OcDirPkgDefn(os.RelPath("policy"), "OpenConfig Policy YANG Modules")
+  object OcPolicyForwardingPkg extends OcDirPkgDefn(os.RelPath("policy-forwarding"), "OpenConfig Policy Forwarding YANG Modules")
+  object OcProbesPkg extends OcDirPkgDefn(os.RelPath("probes"), "OpenConfig Probes YANG Modules")
+  object OcPtpPkg extends OcDirPkgDefn(os.RelPath("ptp"), "OpenConfig Precision Time Protocol (PTP) YANG Modules")
+  object OcQosPkg extends OcDirPkgDefn(os.RelPath("qos"), "OpenConfig Quality of Service (QoS) YANG Modules")
+  object OcRelayAgentPkg extends OcDirPkgDefn(os.RelPath("relay-agent"), "OpenConfig Relay Agent YANG Modules")
+  object OcRibPkg extends OcDirPkgDefn(os.RelPath("rib"), "OpenConfig Routing Information Base (RIB) YANG Modules")
+  object OcSamplingPkg extends OcDirPkgDefn(os.RelPath("sampling"), "OpenConfig Sampling YANG Modules")
+  object OcSegmentRoutingPkg extends OcDirPkgDefn(os.RelPath("segment-routing"), "OpenConfig Segment Routing YANG Modules")
+  object OcStpPkg extends OcDirPkgDefn(os.RelPath("stp"), "OpenConfig Spanning Tree Protocol (STP) YANG Modules")
+  object OcSystemPkg extends OcDirPkgDefn(os.RelPath("system"), "OpenConfig System YANG Modules")
+  object OcTelemetryPkg extends OcDirPkgDefn(os.RelPath("telemetry"), "OpenConfig Telemetry YANG Modules")
+  object OcTypesPkg extends OcDirPkgDefn(os.RelPath("types"), "OpenConfig Types YANG Modules")
+  object OcVlanPkg extends OcDirPkgDefn(os.RelPath("vlan"), "OpenConfig VLAN YANG Modules")
+  object OcWifiPkg extends OcDirPkgDefn(os.RelPath("wifi"), "OpenConfig WiFi YANG Modules")
+
+  object OcAllPkg extends OcPkgDefn {
+    def name = "oc-all-pkg"
+    def version = "2.0.0"
+    def description = "OpenConfig YANG Modules"
+    def reference = "https://github.com/openconfig/public/"
+
+    // def includedPackages =
+    //   Seq(IetfRoutingCommonTypesPkg)
+
+    // TODO: Some of these modules include sub-modules, they should also be
+    // included in the package definition.
+
+    def moduleFiles = Task {
+      val path = OcGitClone.repo().path / "release" / "models"
+      yangFiles(path)
+    }
+  }
+
+
 }
+
+

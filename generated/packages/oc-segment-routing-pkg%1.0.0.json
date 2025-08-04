@@ -1,0 +1,50 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-segment-routing-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-segment-routing-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.261316Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Segment Routing YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/segment-routing",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-rsvp-sr-ext",
+              "version": "2019-07-09",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-segment-routing-types",
+              "version": "2020-02-04",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-srte-policy",
+              "version": "2021-07-28",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-segment-routing",
+              "version": "2023-08-09",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

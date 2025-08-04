@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-extensions-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-extensions-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.329928Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Extensions YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/extensions",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-codegen-extensions",
+              "version": "2020-10-05",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-metadata",
+              "version": "2020-08-06",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

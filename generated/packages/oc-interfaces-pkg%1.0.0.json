@@ -1,0 +1,99 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-interfaces-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-interfaces-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.412276Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Interfaces YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/interfaces",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-if-8021x",
+              "version": "2020-01-28",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-ip-ext",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-tunnel",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-ethernet",
+              "version": "2024-09-17",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-ip",
+              "version": "2025-06-20",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-sdn-ext",
+              "version": "2024-02-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-aggregate",
+              "version": "2025-04-22",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-ethernet-ext",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-poe",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-interfaces",
+              "version": "2024-12-05",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-if-rates",
+              "version": "2024-04-02",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

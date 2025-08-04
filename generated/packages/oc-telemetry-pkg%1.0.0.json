@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-telemetry-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-telemetry-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.195783Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Telemetry YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/telemetry",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-telemetry",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-telemetry-types",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

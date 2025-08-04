@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-local-routing-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-local-routing-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.343036Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Local Routing YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/local-routing",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-local-routing-network-instance",
+              "version": "2025-07-01",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-local-routing",
+              "version": "2025-07-29",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

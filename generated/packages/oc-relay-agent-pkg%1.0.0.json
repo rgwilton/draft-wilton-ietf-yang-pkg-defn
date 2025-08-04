@@ -1,0 +1,29 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-relay-agent-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-relay-agent-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.211565Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Relay Agent YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/relay-agent",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-relay-agent",
+              "version": "2023-02-06",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

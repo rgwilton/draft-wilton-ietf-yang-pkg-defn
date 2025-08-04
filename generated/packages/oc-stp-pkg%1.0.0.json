@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-stp-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-stp-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.318197Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Spanning Tree Protocol (STP) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/stp",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-spanning-tree-types",
+              "version": "2021-06-16",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-spanning-tree",
+              "version": "2019-11-28",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

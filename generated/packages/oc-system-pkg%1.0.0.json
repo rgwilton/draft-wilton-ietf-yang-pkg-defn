@@ -1,0 +1,143 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-system-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-system-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.346997Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig System YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/system",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-system-utilization",
+              "version": "2023-02-13",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-system-controlplane",
+              "version": "2023-03-03",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-hashing",
+              "version": "2023-08-08",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-aaa-types",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-system-terminal",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-aaa",
+              "version": "2022-07-29",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-aaa-tacacs",
+                  "version": "2022-07-29",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aaa-radius",
+                  "version": "2022-07-29",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "openconfig-license",
+              "version": "2020-04-22",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-alarm-types",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-system-grpc",
+              "version": "2024-05-29",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-alarms",
+              "version": "2019-07-09",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-procmon",
+              "version": "2019-03-15",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-system",
+              "version": "2024-09-24",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-messages",
+              "version": "2024-07-15",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-system-logging",
+              "version": "2024-08-20",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-system-bootz",
+              "version": "2023-06-16",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-macsec-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-macsec-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.284551Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig MACsec YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/macsec",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-macsec",
+              "version": "2025-01-02",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-macsec-types",
+              "version": "2019-07-01",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

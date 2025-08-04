@@ -1,0 +1,29 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-bfd-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-bfd-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.362620Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Bidirectional Forwarding Detection (BFD) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/bfd",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-bfd",
+              "version": "2025-03-18",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

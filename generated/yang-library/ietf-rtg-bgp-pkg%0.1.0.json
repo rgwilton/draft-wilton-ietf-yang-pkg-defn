@@ -1,0 +1,172 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "Package ietf-rtg-bgp-pkg@0.1.0 schema",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-library:library": {
+        "module-set": [
+          {
+            "name": "Package ietf-rtg-bgp-pkg@0.1.0",
+            "module": [
+              {
+                "name": "ietf-routing",
+                "revision": "2018-03-13",
+                "ietf-yang-library-semver:version": "2018-03-13",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-routing@2018-03-13.yang"
+                ]
+              },
+              {
+                "name": "iana-bgp-rib-types",
+                "revision": "2024-10-21",
+                "ietf-yang-library-semver:version": "2024-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/iana-bgp-rib-types@2024-10-21.yang"
+                ]
+              },
+              {
+                "name": "ietf-bgp-policy",
+                "revision": "2024-10-21",
+                "ietf-yang-library-semver:version": "2024-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-bgp-policy@2024-10-21.yang"
+                ]
+              },
+              {
+                "name": "iana-bgp-community-types",
+                "revision": "2024-10-21",
+                "ietf-yang-library-semver:version": "2024-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/iana-bgp-community-types@2024-10-21.yang"
+                ]
+              },
+              {
+                "name": "ietf-routing-policy",
+                "revision": "2021-10-11",
+                "ietf-yang-library-semver:version": "2021-10-11",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-routing-policy@2021-10-11.yang"
+                ]
+              },
+              {
+                "name": "ietf-key-chain",
+                "revision": "2017-06-15",
+                "ietf-yang-library-semver:version": "2017-06-15",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-key-chain@2017-06-15.yang"
+                ]
+              },
+              {
+                "name": "ietf-bgp",
+                "revision": "2024-10-21",
+                "ietf-yang-library-semver:version": "2024-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-bgp@2024-10-21.yang"
+                ]
+              },
+              {
+                "name": "iana-bgp-types",
+                "revision": "2024-10-21",
+                "ietf-yang-library-semver:version": "2024-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/iana-bgp-types@2024-10-21.yang"
+                ]
+              },
+              {
+                "name": "iana-bgp-notification",
+                "revision": "2024-10-21",
+                "ietf-yang-library-semver:version": "2024-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/iana-bgp-notification@2024-10-21.yang"
+                ]
+              }
+            ],
+            "import-only-module": [
+              {
+                "name": "ietf-routing-types",
+                "revision": "2017-12-04",
+                "ietf-yang-library-semver:version": "2017-12-04",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-routing-types@2017-12-04.yang"
+                ]
+              },
+              {
+                "name": "ietf-netconf-acm",
+                "revision": "2018-02-14",
+                "ietf-yang-library-semver:version": "2018-02-14",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-netconf-acm@2018-02-14.yang"
+                ]
+              },
+              {
+                "name": "ietf-routing",
+                "revision": "2018-03-13",
+                "ietf-yang-library-semver:version": "2018-03-13",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-routing@2018-03-13.yang"
+                ]
+              },
+              {
+                "name": "iana-bfd-types",
+                "revision": "2021-10-21",
+                "ietf-yang-library-semver:version": "2021-10-21",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/iana-bfd-types@2021-10-21.yang"
+                ]
+              },
+              {
+                "name": "ietf-bfd-types",
+                "revision": "2022-09-22",
+                "ietf-yang-library-semver:version": "2022-09-22",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-bfd-types@2022-09-22.yang"
+                ]
+              },
+              {
+                "name": "ietf-interfaces",
+                "revision": "2018-02-20",
+                "ietf-yang-library-semver:version": "2018-02-20",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-interfaces@2018-02-20.yang"
+                ]
+              },
+              {
+                "name": "ietf-yang-types",
+                "revision": "2013-07-15",
+                "ietf-yang-library-semver:version": "2013-07-15",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-yang-types@2013-07-15.yang"
+                ]
+              },
+              {
+                "name": "ietf-inet-types",
+                "revision": "2013-07-15",
+                "ietf-yang-library-semver:version": "2013-07-15",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/ietf-inet-types@2013-07-15.yang"
+                ]
+              },
+              {
+                "name": "iana-routing-types",
+                "revision": "2025-02-18",
+                "ietf-yang-library-semver:version": "2025-02-18",
+                "location": [
+                  "https://www.iana.org/assignments/yang-parameters/iana-routing-types@2025-02-18.yang"
+                ]
+              }
+            ]
+          }
+        ],
+        "schema": [
+          {
+            "name": "Package ietf-rtg-bgp-pkg@0.1.0 schema",
+            "module-set": [
+              "Package ietf-rtg-bgp-pkg@0.1.0"
+            ]
+          }
+        ],
+        "content-id": "17665b8f"
+      }
+    }
+  }
+}

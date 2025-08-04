@@ -1,0 +1,29 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-gnpsi-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-gnpsi-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.305271Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig gNPSI YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/gnpsi",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-gnpsi-types",
+              "version": "2024-05-29",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

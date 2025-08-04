@@ -1,0 +1,57 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-acl-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-acl-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.432049Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Access Control List (ACE) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/acl",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-icmpv6-types",
+              "version": "2023-05-02",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-packet-match",
+              "version": "2023-03-01",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-packet-match-types",
+              "version": "2023-01-29",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-icmpv4-types",
+              "version": "2023-01-26",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-acl",
+              "version": "2023-02-06",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

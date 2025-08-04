@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-lldp-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-lldp-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.398965Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Link Layer Discovery Protocol (LLDP) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/lldp",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-lldp",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-lldp-types",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-sampling-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-sampling-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.177643Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Sampling YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/sampling",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-sampling-sflow",
+              "version": "2025-05-13",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-sampling",
+              "version": "2022-06-21",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

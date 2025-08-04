@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-vlan-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-vlan-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.215349Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig VLAN YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/vlan",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-vlan",
+              "version": "2023-02-07",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-vlan-types",
+              "version": "2022-05-24",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

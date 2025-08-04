@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-ate-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-ate-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.364888Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Automated Test Equipment (ATE) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/ate",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-ate-intf",
+              "version": "2019-08-07",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-ate-flow",
+              "version": "2022-04-29",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

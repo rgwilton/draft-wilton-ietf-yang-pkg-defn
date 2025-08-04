@@ -1,0 +1,85 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-optical-transport-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-optical-transport-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.446493Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Optical Transport YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/optical-transport",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-terminal-device",
+              "version": "2024-06-12",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-transport-line-connectivity",
+              "version": "2019-06-27",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-optical-attenuator",
+              "version": "2024-07-10",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-wavelength-router",
+              "version": "2024-04-08",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-transport-line-common",
+              "version": "2019-06-03",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-transport-types",
+              "version": "2024-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-channel-monitor",
+              "version": "2024-04-04",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-optical-amplifier",
+              "version": "2019-12-06",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-transport-line-protection",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

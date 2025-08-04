@@ -1,0 +1,64 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-wifi-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-wifi-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.293871Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig WiFi YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/wifi",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-ap-manager",
+              "version": "2023-05-26",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-access-points",
+              "version": "2023-06-26",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-wifi-mac",
+              "version": "2024-08-22",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-ap-interfaces",
+              "version": "2023-08-10",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-wifi-phy",
+              "version": "2025-04-08",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-wifi-types",
+              "version": "2024-04-25",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

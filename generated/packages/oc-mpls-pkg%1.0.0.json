@@ -1,0 +1,80 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-mpls-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-mpls-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.386594Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Multiprotocol Label Switching (MPLS) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/mpls",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-mpls-sr",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-mpls-ldp",
+              "version": "2023-02-06",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-mpls-rsvp",
+              "version": "2023-02-06",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-mpls-types",
+              "version": "2023-12-14",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-mpls",
+              "version": "2025-06-24",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-mpls-te",
+                  "version": "2025-06-24",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-mpls-igp",
+                  "version": "2025-06-24",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-mpls-static",
+                  "version": "2025-06-24",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

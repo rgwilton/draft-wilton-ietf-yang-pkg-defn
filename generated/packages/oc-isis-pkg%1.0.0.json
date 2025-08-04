@@ -1,0 +1,66 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-isis-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-isis-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.431782Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig IS-IS YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/isis",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-isis-types",
+              "version": "2022-02-11",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-isis-policy",
+              "version": "2023-11-02",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-isis-lsdb-types",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-isis",
+              "version": "2024-02-28",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-isis-routing",
+                  "version": "2024-02-28",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-isis-lsp",
+                  "version": "2024-02-28",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

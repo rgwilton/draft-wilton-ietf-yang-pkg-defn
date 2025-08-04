@@ -1,0 +1,43 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-types-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-types-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.342408Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Types YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/types",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-yang-types",
+              "version": "2024-05-30",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-inet-types",
+              "version": "2024-01-05",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-types",
+              "version": "2024-01-31",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

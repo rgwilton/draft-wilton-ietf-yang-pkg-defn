@@ -38,8 +38,8 @@ object IetfRoutingCommonTypesPkg extends IetfRoutingPkgDefn {
 
   def importOnlyModules =
     Seq(
-      "ietf-routing-types@2017-12-04.yang",
-      "iana-routing-types@2025-02-18.yang",
+      "ietf-routing-types@2017-12-04",
+      "iana-routing-types@2025-02-18",
       "iana-bfd-types@2021-10-21",
       "ietf-bfd-types@2022-09-22",
       "ietf-routing@2018-03-13"

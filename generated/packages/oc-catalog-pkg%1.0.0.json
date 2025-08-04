@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-catalog-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-catalog-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.353776Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Catalog YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/catalog",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-catalog-types",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-module-catalog",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-gnsi-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-gnsi-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.362971Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig gNSI YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/gnsi",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-gnsi",
+              "version": "2024-02-13",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-gnsi-pathz",
+              "version": "2024-02-13",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-gnsi-acctz",
+              "version": "2024-12-24",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-gnsi-credentialz",
+              "version": "2024-09-10",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-gnsi-certz",
+              "version": "2024-03-05",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-gnsi-authz",
+              "version": "2024-02-13",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

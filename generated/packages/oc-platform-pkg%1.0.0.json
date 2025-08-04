@@ -1,0 +1,143 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-platform-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-platform-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.370019Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Platform YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/platform",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-platform-healthz",
+              "version": "2023-04-11",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-fan",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-psu",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-types",
+              "version": "2024-11-04",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-ext",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-storage",
+              "version": "2024-08-26",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-fabric",
+              "version": "2022-07-28",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-software",
+              "version": "2021-06-16",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-port",
+              "version": "2023-03-22",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-transceiver",
+              "version": "2024-10-09",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-linecard",
+              "version": "2024-04-12",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-controller-card",
+              "version": "2024-04-10",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-integrated-circuit",
+              "version": "2022-04-20",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-pipeline-counters",
+              "version": "2023-10-08",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform-cpu",
+              "version": "2018-11-21",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-platform",
+              "version": "2025-01-30",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-platform-common",
+                  "version": "2025-01-30",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

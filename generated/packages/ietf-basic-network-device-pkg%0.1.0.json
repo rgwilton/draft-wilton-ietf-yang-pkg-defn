@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "ietf-basic-network-device-pkg",
         "version": "0.1.0",
-        "timestamp": "2025-05-25T17:29:18.725336Z",
+        "timestamp": "2025-08-04T15:45:40.854260Z",
         "organization": "IETF",
         "contact": "IESG",
         "description": "YANG modules and dependencies for a basic network device.\n\nThis includes, hardware, interfaces, basic IPv4 and IPv6, but excludes\nQoS, ACLs, network-instances and routing protocols.",
@@ -18,7 +18,7 @@
               "name": "ietf-yang-types-base-pkg",
               "version": "0.1.0",
               "location": [
-                "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/pkgs/common/IetfCommonTypesBasePkg/writePackage.dest/ietf-yang-types-base-pkg%0.1.0.json"
+                "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/pkgs/common/IetfCommonTypesBasePkg/makePackage.dest/yang-pkg.json"
               ]
             }
           ],
@@ -70,7 +70,7 @@
             {
               "name": "iana-hardware",
               "version": "2018-03-13",
-              "replaces-version": [
+              "location": [
                 "https://www.iana.org/assignments/yang-parameters/iana-hardware@2018-03-13.yang"
               ]
             }

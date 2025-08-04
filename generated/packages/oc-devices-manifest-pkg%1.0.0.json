@@ -1,0 +1,36 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-devices-manifest-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-devices-manifest-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.390213Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Devices Manifest YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/devices-manifest",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-terminal-device-properties",
+              "version": "2024-05-28",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-terminal-device-property-types",
+              "version": "2024-05-28",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

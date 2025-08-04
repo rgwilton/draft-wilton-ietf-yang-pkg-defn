@@ -2,24 +2,20 @@
   "yangPkg": {
     "name": "ietf-svc-l2vpn-pkg",
     "version": "0.1.0",
-    "timestamp": "2025-05-25T08:20:04.693132Z",
-    "organization": "IETF",
-    "contact": "IESG",
-    "description": "IETF L2VPN Service YANG modules",
-    "reference": "RFC 8466",
-    "complete": false,
-    "includes": {
-      "module": [
-        {
-          "name": "ietf-l2vpn-svc",
-          "version": "2018-10-09",
-          "location": [
-            "https://www.iana.org/assignments/yang-parameters/ietf-l2vpn-svc@2018-10-09.yang"
-          ]
-        }
-      ]
-    }
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/pkgs/service/IetfServiceL2vpnPkg/makePackage.dest/yang-pkg.json"
+    ]
   },
+  "includedPkgs": [
+    {
+      "name": "ietf-svc-cmn-types-pkg",
+      "version": "0.1.0"
+    },
+    {
+      "name": "ietf-yang-types-base-pkg",
+      "version": "0.1.0"
+    }
+  ],
   "modules": {
     "ietf-l2vpn-svc": {
       "name": "ietf-l2vpn-svc",
@@ -28,5 +24,46 @@
         "https://www.iana.org/assignments/yang-parameters/ietf-l2vpn-svc@2018-10-09.yang"
       ]
     }
-  }
+  },
+  "importOnlyModules": [
+    [
+      [
+        "ietf-yang-types",
+        "2013-07-15"
+      ],
+      {
+        "name": "ietf-yang-types",
+        "version": "2013-07-15",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-yang-types@2013-07-15.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-inet-types",
+        "2013-07-15"
+      ],
+      {
+        "name": "ietf-inet-types",
+        "version": "2013-07-15",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-inet-types@2013-07-15.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-netconf-acm",
+        "2018-02-14"
+      ],
+      {
+        "name": "ietf-netconf-acm",
+        "version": "2018-02-14",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-netconf-acm@2018-02-14.yang"
+        ]
+      }
+    ]
+  ]
 }

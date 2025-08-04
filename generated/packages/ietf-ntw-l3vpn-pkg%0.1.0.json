@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "ietf-ntw-l3vpn-pkg",
         "version": "0.1.0",
-        "timestamp": "2025-05-25T17:29:18.738683Z",
+        "timestamp": "2025-08-04T15:45:40.857206Z",
         "organization": "IETF",
         "contact": "IESG",
         "description": "IETF L3VPN Network YANG modules",
@@ -18,7 +18,7 @@
               "name": "ietf-ntw-common-pkg",
               "version": "0.1.0",
               "location": [
-                "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/pkgs/network/IetfNtwCommonPkg/writePackage.dest/ietf-ntw-common-pkg%0.1.0.json"
+                "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/pkgs/network/IetfNtwCommonPkg/makePackage.dest/yang-pkg.json"
               ]
             }
           ],

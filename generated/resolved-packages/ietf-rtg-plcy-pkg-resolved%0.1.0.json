@@ -2,40 +2,20 @@
   "yangPkg": {
     "name": "ietf-rtg-plcy-pkg",
     "version": "0.1.0",
-    "timestamp": "2025-05-25T08:20:04.693161Z",
-    "organization": "IETF",
-    "contact": "IESG",
-    "description": "IETF Routing Policy YANG module",
-    "reference": "RFC 9067",
-    "complete": false,
-    "includes": {
-      "module": [
-        {
-          "name": "ietf-routing-policy",
-          "version": "2021-10-11",
-          "location": [
-            "https://www.iana.org/assignments/yang-parameters/ietf-routing-policy@2021-10-11.yang"
-          ]
-        }
-      ],
-      "import-only-module": [
-        {
-          "name": "ietf-interfaces",
-          "version": "2018-02-20",
-          "replaces-version": [
-            "https://www.iana.org/assignments/yang-parameters/ietf-interfaces@2018-02-20.yang"
-          ]
-        },
-        {
-          "name": "ietf-routing",
-          "version": "2018-03-13",
-          "replaces-version": [
-            "https://www.iana.org/assignments/yang-parameters/ietf-routing@2018-03-13.yang"
-          ]
-        }
-      ]
-    }
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/pkgs/device/routing/IetfRoutingPolicyPkg/makePackage.dest/yang-pkg.json"
+    ]
   },
+  "includedPkgs": [
+    {
+      "name": "ietf-rtg-common-types-pkg",
+      "version": "0.1.0"
+    },
+    {
+      "name": "ietf-yang-types-base-pkg",
+      "version": "0.1.0"
+    }
+  ],
   "modules": {
     "ietf-routing-policy": {
       "name": "ietf-routing-policy",
@@ -48,14 +28,27 @@
   "importOnlyModules": [
     [
       [
-        "ietf-interfaces",
-        "2018-02-20"
+        "ietf-netconf-acm",
+        "2018-02-14"
       ],
       {
-        "name": "ietf-interfaces",
-        "version": "2018-02-20",
-        "replaces-version": [
-          "https://www.iana.org/assignments/yang-parameters/ietf-interfaces@2018-02-20.yang"
+        "name": "ietf-netconf-acm",
+        "version": "2018-02-14",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-netconf-acm@2018-02-14.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "iana-routing-types",
+        "2025-02-18.yang"
+      ],
+      {
+        "name": "iana-routing-types",
+        "version": "2025-02-18.yang",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/iana-routing-types@2025-02-18.yang.yang"
         ]
       }
     ],
@@ -67,8 +60,86 @@
       {
         "name": "ietf-routing",
         "version": "2018-03-13",
-        "replaces-version": [
+        "location": [
           "https://www.iana.org/assignments/yang-parameters/ietf-routing@2018-03-13.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-inet-types",
+        "2013-07-15"
+      ],
+      {
+        "name": "ietf-inet-types",
+        "version": "2013-07-15",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-inet-types@2013-07-15.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "iana-bfd-types",
+        "2021-10-21"
+      ],
+      {
+        "name": "iana-bfd-types",
+        "version": "2021-10-21",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/iana-bfd-types@2021-10-21.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-routing-types",
+        "2017-12-04.yang"
+      ],
+      {
+        "name": "ietf-routing-types",
+        "version": "2017-12-04.yang",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-routing-types@2017-12-04.yang.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-bfd-types",
+        "2022-09-22"
+      ],
+      {
+        "name": "ietf-bfd-types",
+        "version": "2022-09-22",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-bfd-types@2022-09-22.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-interfaces",
+        "2018-02-20"
+      ],
+      {
+        "name": "ietf-interfaces",
+        "version": "2018-02-20",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-interfaces@2018-02-20.yang"
+        ]
+      }
+    ],
+    [
+      [
+        "ietf-yang-types",
+        "2013-07-15"
+      ],
+      {
+        "name": "ietf-yang-types",
+        "version": "2013-07-15",
+        "location": [
+          "https://www.iana.org/assignments/yang-parameters/ietf-yang-types@2013-07-15.yang"
         ]
       }
     ]

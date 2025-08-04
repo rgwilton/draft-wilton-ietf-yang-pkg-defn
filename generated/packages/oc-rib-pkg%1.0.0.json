@@ -1,0 +1,73 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-rib-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-rib-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.319497Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Routing Information Base (RIB) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/rib",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-rib-bgp-ext",
+              "version": "2019-04-25",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-rib-bgp",
+              "version": "2022-12-20",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-rib-bgp-tables",
+                  "version": "2022-12-20",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-rib-bgp-attributes",
+                  "version": "2022-12-20",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-rib-bgp-shared-attributes",
+                  "version": "2022-12-20",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-rib-bgp-table-attributes",
+                  "version": "2022-12-20",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "openconfig-rib-bgp-types",
+              "version": "2019-03-14",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

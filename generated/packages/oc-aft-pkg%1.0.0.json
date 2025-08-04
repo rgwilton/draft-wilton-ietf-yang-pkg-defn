@@ -1,0 +1,101 @@
+{
+  "ietf-yang-instance-data:instance-data-set": {
+    "name": "oc-aft-pkg",
+    "description": "YANG Package definition",
+    "content-data": {
+      "ietf-yang-package-instance:package": {
+        "name": "oc-aft-pkg",
+        "version": "1.0.0",
+        "timestamp": "2025-08-04T15:45:42.420602Z",
+        "organization": "OpenConfig",
+        "contact": "TODO: Add contact information",
+        "description": "OpenConfig Abstract Forwarding Tables (AFT) YANG Modules",
+        "reference": "https://github.com/openconfig/public/tree/master/aft",
+        "complete": false,
+        "includes": {
+          "module": [
+            {
+              "name": "openconfig-aft-summary",
+              "version": "2024-01-12",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-aft-types",
+              "version": "2025-01-28",
+              "location": [
+                ""
+              ]
+            },
+            {
+              "name": "openconfig-aft",
+              "version": "2025-07-17",
+              "location": [
+                ""
+              ],
+              "submodule": [
+                {
+                  "name": "openconfig-aft-pf",
+                  "version": "2025-05-15",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aft-ipv6",
+                  "version": "2025-05-15",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aft-common",
+                  "version": "2025-07-17",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aft-ethernet",
+                  "version": "2025-05-15",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aft-ipv4",
+                  "version": "2025-05-15",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aft-mpls",
+                  "version": "2025-05-15",
+                  "location": [
+                    ""
+                  ]
+                },
+                {
+                  "name": "openconfig-aft-state-synced",
+                  "version": "2025-05-15",
+                  "location": [
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "openconfig-aft-network-instance",
+              "version": "2023-04-25",
+              "location": [
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}
