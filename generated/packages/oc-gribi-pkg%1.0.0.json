@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "oc-gribi-pkg",
         "version": "1.0.0",
-        "timestamp": "2025-08-04T15:45:42.293437Z",
+        "timestamp": "2025-08-05T13:31:57.607559Z",
         "organization": "OpenConfig",
         "contact": "TODO: Add contact information",
         "description": "OpenConfig gRIBI YANG Modules",

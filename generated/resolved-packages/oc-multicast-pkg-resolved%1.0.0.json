@@ -1,0 +1,39 @@
+{
+  "yangPkg": {
+    "name": "oc-multicast-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcMulticastPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-igmp": {
+      "name": "openconfig-igmp",
+      "version": "2023-02-03",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-igmp-types": {
+      "name": "openconfig-igmp-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-pim-types": {
+      "name": "openconfig-pim-types",
+      "version": "2024-05-31",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-pim": {
+      "name": "openconfig-pim",
+      "version": "2024-12-06",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

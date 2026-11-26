@@ -1,0 +1,69 @@
+{
+  "yangPkg": {
+    "name": "oc-mpls-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcMplsPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-mpls-sr": {
+      "name": "openconfig-mpls-sr",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls-types": {
+      "name": "openconfig-mpls-types",
+      "version": "2023-12-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls": {
+      "name": "openconfig-mpls",
+      "version": "2025-06-24",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-mpls-te",
+          "version": "2025-06-24",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-mpls-igp",
+          "version": "2025-06-24",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-mpls-static",
+          "version": "2025-06-24",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-mpls-rsvp": {
+      "name": "openconfig-mpls-rsvp",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls-ldp": {
+      "name": "openconfig-mpls-ldp",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

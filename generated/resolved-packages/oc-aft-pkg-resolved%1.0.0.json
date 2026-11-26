@@ -1,0 +1,90 @@
+{
+  "yangPkg": {
+    "name": "oc-aft-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcAftPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-aft-network-instance": {
+      "name": "openconfig-aft-network-instance",
+      "version": "2023-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aft": {
+      "name": "openconfig-aft",
+      "version": "2025-07-17",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-aft-pf",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-ipv6",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-common",
+          "version": "2025-07-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-ethernet",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-ipv4",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-mpls",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-state-synced",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-aft-types": {
+      "name": "openconfig-aft-types",
+      "version": "2025-01-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aft-summary": {
+      "name": "openconfig-aft-summary",
+      "version": "2024-01-12",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

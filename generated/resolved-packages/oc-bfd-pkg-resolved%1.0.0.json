@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-bfd-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcBfdPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-bfd": {
+      "name": "openconfig-bfd",
+      "version": "2025-03-18",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

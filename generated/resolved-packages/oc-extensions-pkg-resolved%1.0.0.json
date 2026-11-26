@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-extensions-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcExtensionsPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-codegen-extensions": {
+      "name": "openconfig-codegen-extensions",
+      "version": "2020-10-05",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-metadata": {
+      "name": "openconfig-metadata",
+      "version": "2020-08-06",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

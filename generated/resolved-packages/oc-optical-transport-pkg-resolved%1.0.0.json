@@ -1,0 +1,74 @@
+{
+  "yangPkg": {
+    "name": "oc-optical-transport-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcOpticalTransportPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-transport-line-connectivity": {
+      "name": "openconfig-transport-line-connectivity",
+      "version": "2019-06-27",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-channel-monitor": {
+      "name": "openconfig-channel-monitor",
+      "version": "2024-04-04",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-line-protection": {
+      "name": "openconfig-transport-line-protection",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-optical-amplifier": {
+      "name": "openconfig-optical-amplifier",
+      "version": "2019-12-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wavelength-router": {
+      "name": "openconfig-wavelength-router",
+      "version": "2024-04-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-types": {
+      "name": "openconfig-transport-types",
+      "version": "2024-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-line-common": {
+      "name": "openconfig-transport-line-common",
+      "version": "2019-06-03",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-optical-attenuator": {
+      "name": "openconfig-optical-attenuator",
+      "version": "2024-07-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-terminal-device": {
+      "name": "openconfig-terminal-device",
+      "version": "2024-06-12",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

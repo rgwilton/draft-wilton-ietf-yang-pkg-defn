@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-devices-manifest-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcDevicesManifestPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-terminal-device-properties": {
+      "name": "openconfig-terminal-device-properties",
+      "version": "2024-05-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-terminal-device-property-types": {
+      "name": "openconfig-terminal-device-property-types",
+      "version": "2024-05-28",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "yangPkg": {
+    "name": "oc-rib-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcRibPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-rib-bgp-ext": {
+      "name": "openconfig-rib-bgp-ext",
+      "version": "2019-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-rib-bgp-types": {
+      "name": "openconfig-rib-bgp-types",
+      "version": "2019-03-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-rib-bgp": {
+      "name": "openconfig-rib-bgp",
+      "version": "2022-12-20",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-rib-bgp-tables",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-rib-bgp-attributes",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-rib-bgp-shared-attributes",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-rib-bgp-table-attributes",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    }
+  }
+}

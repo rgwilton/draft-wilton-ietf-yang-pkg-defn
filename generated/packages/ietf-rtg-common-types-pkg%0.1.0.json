@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "ietf-rtg-common-types-pkg",
         "version": "0.1.0",
-        "timestamp": "2025-08-04T15:45:40.853570Z",
+        "timestamp": "2025-08-05T13:31:56.464061Z",
         "organization": "IETF",
         "contact": "IESG",
         "description": "Common types for IETF routing YANG modules",

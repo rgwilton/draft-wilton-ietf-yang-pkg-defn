@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-flex-algo-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcFlexAlgoPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-flexalgo": {
+      "name": "openconfig-flexalgo",
+      "version": "2023-05-24",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

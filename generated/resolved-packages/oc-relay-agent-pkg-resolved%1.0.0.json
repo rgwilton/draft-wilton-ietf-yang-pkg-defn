@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-relay-agent-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcRelayAgentPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-relay-agent": {
+      "name": "openconfig-relay-agent",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

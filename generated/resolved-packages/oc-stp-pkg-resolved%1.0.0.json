@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-stp-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcStpPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-spanning-tree-types": {
+      "name": "openconfig-spanning-tree-types",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-spanning-tree": {
+      "name": "openconfig-spanning-tree",
+      "version": "2019-11-28",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "yangPkg": {
+    "name": "oc-segment-routing-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcSegmentRoutingPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-segment-routing-types": {
+      "name": "openconfig-segment-routing-types",
+      "version": "2020-02-04",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-segment-routing": {
+      "name": "openconfig-segment-routing",
+      "version": "2023-08-09",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-srte-policy": {
+      "name": "openconfig-srte-policy",
+      "version": "2021-07-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-rsvp-sr-ext": {
+      "name": "openconfig-rsvp-sr-ext",
+      "version": "2019-07-09",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

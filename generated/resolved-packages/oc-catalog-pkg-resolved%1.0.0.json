@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-catalog-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcCatalogPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-module-catalog": {
+      "name": "openconfig-module-catalog",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-catalog-types": {
+      "name": "openconfig-catalog-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

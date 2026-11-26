@@ -1,0 +1,48 @@
+{
+  "yangPkg": {
+    "name": "oc-qos-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcQosPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-qos": {
+      "name": "openconfig-qos",
+      "version": "2023-10-13",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-qos-elements",
+          "version": "2023-10-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-qos-mem-mgmt",
+          "version": "2023-10-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-qos-interfaces",
+          "version": "2023-10-13",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-qos-types": {
+      "name": "openconfig-qos-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

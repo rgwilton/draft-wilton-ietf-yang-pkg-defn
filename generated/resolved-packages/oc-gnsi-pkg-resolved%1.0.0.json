@@ -1,0 +1,53 @@
+{
+  "yangPkg": {
+    "name": "oc-gnsi-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcGnsiPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-gnsi-credentialz": {
+      "name": "openconfig-gnsi-credentialz",
+      "version": "2024-09-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi": {
+      "name": "openconfig-gnsi",
+      "version": "2024-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-pathz": {
+      "name": "openconfig-gnsi-pathz",
+      "version": "2024-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-acctz": {
+      "name": "openconfig-gnsi-acctz",
+      "version": "2024-12-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-certz": {
+      "name": "openconfig-gnsi-certz",
+      "version": "2024-03-05",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-authz": {
+      "name": "openconfig-gnsi-authz",
+      "version": "2024-02-13",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

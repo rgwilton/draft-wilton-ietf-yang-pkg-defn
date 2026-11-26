@@ -1,0 +1,55 @@
+{
+  "yangPkg": {
+    "name": "oc-isis-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcIsisPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-isis": {
+      "name": "openconfig-isis",
+      "version": "2024-02-28",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-isis-routing",
+          "version": "2024-02-28",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-isis-lsp",
+          "version": "2024-02-28",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-isis-lsdb-types": {
+      "name": "openconfig-isis-lsdb-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-isis-types": {
+      "name": "openconfig-isis-types",
+      "version": "2022-02-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-isis-policy": {
+      "name": "openconfig-isis-policy",
+      "version": "2023-11-02",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

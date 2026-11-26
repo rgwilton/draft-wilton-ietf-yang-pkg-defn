@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-gribi-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcGribiPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-gribi": {
+      "name": "openconfig-gribi",
+      "version": "2021-04-06",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

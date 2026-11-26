@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-probes-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcProbesPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-probes": {
+      "name": "openconfig-probes",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-probes-types": {
+      "name": "openconfig-probes-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

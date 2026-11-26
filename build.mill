@@ -1,9 +1,9 @@
-//| mill-version: 1.0.2
+//| mill-version: 1.1.2
 //| mill-jvm-version: temurin:21
 //| mvnDeps:
-//| - uk.org.wilton::ietf-yang-mill-plugin::0.0.6
-//| - uk.org.wilton::yang-pkg-lib:0.0.11
-//| - uk.org.wilton::yang-pkg-mill-plugin::0.0.11
+//| - uk.org.wilton::ietf-yang-mill-plugin::0.0.11
+//| - uk.org.wilton::yang-pkg-lib:0.0.13
+//| - uk.org.wilton::yang-pkg-mill-plugin::0.0.13
 package build
 
 import mill.*
@@ -99,19 +99,57 @@ object `package` extends IETF {
     def description = "OpenConfig YANG Modules"
     def reference = "https://github.com/openconfig/public/"
 
-    // def includedPackages =
-    //   Seq(IetfRoutingCommonTypesPkg)
-
-    // TODO: Some of these modules include sub-modules, they should also be
-    // included in the package definition.
-
-    def moduleFiles = Task {
-      val path = OcGitClone.repo().path / "release" / "models"
-      yangFiles(path)
-    }
+    def includedPackages = Seq(
+      OcAclPkg,
+      OcAftPkg,
+      OcAtePkg,
+      OcBfdPkg,
+      OcBgpPkg,
+      OcCatalogPkg,
+      OcDefinedSetsPkg,
+      OcDevicesManifestPkg,
+      OcEthernetSegmentsPkg,
+      OcExtensionsPkg,
+      OcFirewallPkg,
+      OcFlexAlgoPkg,
+      OcGnpsiPkg,
+      OcGnsiPkg,
+      OcGribiPkg,
+      OcGrpcPkg,
+      OcInterfacesPkg,
+      OcIsisPkg,
+      OcKeychainPkg,
+      OcLacpPkg,
+      OcLldpPkg,
+      OcLocalRoutingPkg,
+      OcMacsecPkg,
+      OcMplsPkg,
+      OcMulticastPkg,
+      OcNetworkInstancePkg,
+      OcOamPkg,
+      OcOpenflowPkg,
+      OcOpticalTransportPkg,
+      OcOspfPkg,
+      OcP4rtPkg,
+      OcPcepPkg,
+      OcPlatformPkg,
+      OcPolicyPkg,
+      OcPolicyForwardingPkg,
+      OcProbesPkg,
+      OcPtpPkg,
+      OcQosPkg,
+      OcRelayAgentPkg,
+      OcRibPkg,
+      OcSamplingPkg,
+      OcSegmentRoutingPkg,
+      OcStpPkg,
+      OcSystemPkg,
+      OcTelemetryPkg,
+      OcTypesPkg,
+      OcVlanPkg,
+      OcWifiPkg
+    )
   }
-
-
 }
 
 

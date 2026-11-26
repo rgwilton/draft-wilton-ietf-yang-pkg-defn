@@ -1,0 +1,76 @@
+{
+  "yangPkg": {
+    "name": "oc-network-instance-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcNetworkInstancePkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-network-instance-static": {
+      "name": "openconfig-network-instance-static",
+      "version": "2025-07-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-types": {
+      "name": "openconfig-network-instance-types",
+      "version": "2021-07-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-l3": {
+      "name": "openconfig-network-instance-l3",
+      "version": "2022-11-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-evpn": {
+      "name": "openconfig-evpn",
+      "version": "2024-08-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-evpn-types": {
+      "name": "openconfig-evpn-types",
+      "version": "2021-06-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-policy": {
+      "name": "openconfig-network-instance-policy",
+      "version": "2024-09-19",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance": {
+      "name": "openconfig-network-instance",
+      "version": "2025-03-26",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-network-instance-l2",
+          "version": "2025-03-26",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-programming-errors": {
+      "name": "openconfig-programming-errors",
+      "version": "2022-10-11",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

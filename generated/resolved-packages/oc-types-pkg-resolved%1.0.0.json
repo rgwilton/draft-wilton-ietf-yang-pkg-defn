@@ -1,0 +1,32 @@
+{
+  "yangPkg": {
+    "name": "oc-types-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcTypesPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-yang-types": {
+      "name": "openconfig-yang-types",
+      "version": "2024-05-30",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-types": {
+      "name": "openconfig-types",
+      "version": "2024-01-31",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-inet-types": {
+      "name": "openconfig-inet-types",
+      "version": "2024-01-05",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

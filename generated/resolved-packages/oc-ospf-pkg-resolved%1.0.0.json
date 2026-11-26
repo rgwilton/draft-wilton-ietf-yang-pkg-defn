@@ -1,0 +1,113 @@
+{
+  "yangPkg": {
+    "name": "oc-ospf-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcOspfPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-ospf-policy": {
+      "name": "openconfig-ospf-policy",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospfv2": {
+      "name": "openconfig-ospfv2",
+      "version": "2024-06-17",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-ospfv2-lsdb",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-common",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-global",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-area",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-area-interface",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-ospfv3-area-interface": {
+      "name": "openconfig-ospfv3-area-interface",
+      "version": "2025-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospf-types": {
+      "name": "openconfig-ospf-types",
+      "version": "2025-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospf": {
+      "name": "openconfig-ospf",
+      "version": "2025-02-13",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-ospf-area",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospf-area-interface",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospf-common",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospf-global",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    }
+  }
+}

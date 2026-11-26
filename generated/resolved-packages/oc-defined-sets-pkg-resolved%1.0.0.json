@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-defined-sets-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcDefinedSetsPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-defined-sets": {
+      "name": "openconfig-defined-sets",
+      "version": "2022-12-14",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

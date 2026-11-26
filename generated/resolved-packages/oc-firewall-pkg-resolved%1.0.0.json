@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-firewall-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcFirewallPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-fw-link-monitoring": {
+      "name": "openconfig-fw-link-monitoring",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-fw-high-availability": {
+      "name": "openconfig-fw-high-availability",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-macsec-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcMacsecPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-macsec": {
+      "name": "openconfig-macsec",
+      "version": "2025-01-02",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-macsec-types": {
+      "name": "openconfig-macsec-types",
+      "version": "2019-07-01",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

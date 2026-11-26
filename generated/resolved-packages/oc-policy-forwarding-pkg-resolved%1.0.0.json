@@ -1,0 +1,48 @@
+{
+  "yangPkg": {
+    "name": "oc-policy-forwarding-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcPolicyForwardingPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-policy-forwarding": {
+      "name": "openconfig-policy-forwarding",
+      "version": "2024-11-14",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-pf-interfaces",
+          "version": "2024-11-14",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-pf-forwarding-policies",
+          "version": "2024-11-14",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-pf-path-groups",
+          "version": "2024-11-14",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-pf-srte": {
+      "name": "openconfig-pf-srte",
+      "version": "2019-10-15",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

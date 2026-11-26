@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "oc-sampling-pkg",
         "version": "1.0.0",
-        "timestamp": "2025-08-04T15:45:42.177643Z",
+        "timestamp": "2025-08-05T13:31:57.431064Z",
         "organization": "OpenConfig",
         "contact": "TODO: Add contact information",
         "description": "OpenConfig Sampling YANG Modules",

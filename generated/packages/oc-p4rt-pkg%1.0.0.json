@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "oc-p4rt-pkg",
         "version": "1.0.0",
-        "timestamp": "2025-08-04T15:45:42.248604Z",
+        "timestamp": "2025-08-05T13:31:57.440346Z",
         "organization": "OpenConfig",
         "contact": "TODO: Add contact information",
         "description": "OpenConfig P4 Runtime YANG Modules",

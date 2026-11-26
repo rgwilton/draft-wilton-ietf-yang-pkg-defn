@@ -1,0 +1,46 @@
+{
+  "yangPkg": {
+    "name": "oc-acl-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcAclPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-packet-match": {
+      "name": "openconfig-packet-match",
+      "version": "2023-03-01",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-packet-match-types": {
+      "name": "openconfig-packet-match-types",
+      "version": "2023-01-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-acl": {
+      "name": "openconfig-acl",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-icmpv4-types": {
+      "name": "openconfig-icmpv4-types",
+      "version": "2023-01-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-icmpv6-types": {
+      "name": "openconfig-icmpv6-types",
+      "version": "2023-05-02",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

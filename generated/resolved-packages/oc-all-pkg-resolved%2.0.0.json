@@ -1,0 +1,1666 @@
+{
+  "yangPkg": {
+    "name": "oc-all-pkg",
+    "version": "2.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcAllPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "includedPkgs": [
+    {
+      "name": "oc-segment-routing-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-gnsi-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-lldp-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-mpls-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-defined-sets-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-rib-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-macsec-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-ethernet-segments-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-sampling-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-platform-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-gribi-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-probes-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-flex-algo-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-policy-forwarding-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-relay-agent-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-catalog-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-network-instance-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-aft-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-firewall-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-wifi-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-stp-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-devices-manifest-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-bgp-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-interfaces-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-vlan-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-system-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-pcep-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-ptp-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-grpc-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-ate-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-p4rt-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-multicast-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-telemetry-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-local-routing-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-keychain-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-ospf-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-gnpsi-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-oam-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-types-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-extensions-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-policy-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-qos-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-openflow-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-acl-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-lacp-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-bfd-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-optical-transport-pkg",
+      "version": "1.0.0"
+    },
+    {
+      "name": "oc-isis-pkg",
+      "version": "1.0.0"
+    }
+  ],
+  "modules": {
+    "openconfig-platform-fan": {
+      "name": "openconfig-platform-fan",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-spanning-tree": {
+      "name": "openconfig-spanning-tree",
+      "version": "2019-11-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospf-policy": {
+      "name": "openconfig-ospf-policy",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-macsec": {
+      "name": "openconfig-macsec",
+      "version": "2025-01-02",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-static": {
+      "name": "openconfig-network-instance-static",
+      "version": "2025-07-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-alarms": {
+      "name": "openconfig-alarms",
+      "version": "2019-07-09",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-pcep": {
+      "name": "openconfig-pcep",
+      "version": "2023-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-bgp-policy": {
+      "name": "openconfig-bgp-policy",
+      "version": "2024-11-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-procmon": {
+      "name": "openconfig-procmon",
+      "version": "2019-03-15",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-line-connectivity": {
+      "name": "openconfig-transport-line-connectivity",
+      "version": "2019-06-27",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aft-network-instance": {
+      "name": "openconfig-aft-network-instance",
+      "version": "2023-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-types": {
+      "name": "openconfig-network-instance-types",
+      "version": "2021-07-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-controlplane": {
+      "name": "openconfig-system-controlplane",
+      "version": "2023-03-03",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-isis": {
+      "name": "openconfig-isis",
+      "version": "2024-02-28",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-isis-routing",
+          "version": "2024-02-28",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-isis-lsp",
+          "version": "2024-02-28",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-aaa-types": {
+      "name": "openconfig-aaa-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls-sr": {
+      "name": "openconfig-mpls-sr",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-fw-link-monitoring": {
+      "name": "openconfig-fw-link-monitoring",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aaa": {
+      "name": "openconfig-aaa",
+      "version": "2022-07-29",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-aaa-tacacs",
+          "version": "2022-07-29",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aaa-radius",
+          "version": "2022-07-29",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-channel-monitor": {
+      "name": "openconfig-channel-monitor",
+      "version": "2024-04-04",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-credentialz": {
+      "name": "openconfig-gnsi-credentialz",
+      "version": "2024-09-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-macsec-types": {
+      "name": "openconfig-macsec-types",
+      "version": "2019-07-01",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-yang-types": {
+      "name": "openconfig-yang-types",
+      "version": "2024-05-30",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ptp": {
+      "name": "openconfig-ptp",
+      "version": "2024-09-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-l3": {
+      "name": "openconfig-network-instance-l3",
+      "version": "2022-11-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-logging": {
+      "name": "openconfig-system-logging",
+      "version": "2024-08-20",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-openflow-types": {
+      "name": "openconfig-openflow-types",
+      "version": "2022-05-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-packet-match": {
+      "name": "openconfig-packet-match",
+      "version": "2023-03-01",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-defined-sets": {
+      "name": "openconfig-defined-sets",
+      "version": "2022-12-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gribi": {
+      "name": "openconfig-gribi",
+      "version": "2021-04-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-igmp": {
+      "name": "openconfig-igmp",
+      "version": "2023-02-03",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-telemetry": {
+      "name": "openconfig-telemetry",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-isis-lsdb-types": {
+      "name": "openconfig-isis-lsdb-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-access-points": {
+      "name": "openconfig-access-points",
+      "version": "2023-06-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-line-protection": {
+      "name": "openconfig-transport-line-protection",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-isis-types": {
+      "name": "openconfig-isis-types",
+      "version": "2022-02-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-bgp-types": {
+      "name": "openconfig-bgp-types",
+      "version": "2024-09-06",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-bgp-errors",
+          "version": "2024-09-06",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-routing-policy": {
+      "name": "openconfig-routing-policy",
+      "version": "2024-11-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi": {
+      "name": "openconfig-gnsi",
+      "version": "2024-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-rib-bgp-ext": {
+      "name": "openconfig-rib-bgp-ext",
+      "version": "2019-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-keychain": {
+      "name": "openconfig-keychain",
+      "version": "2024-05-30",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform": {
+      "name": "openconfig-platform",
+      "version": "2025-01-30",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-platform-common",
+          "version": "2025-01-30",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-optical-amplifier": {
+      "name": "openconfig-optical-amplifier",
+      "version": "2019-12-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-pipeline-counters": {
+      "name": "openconfig-platform-pipeline-counters",
+      "version": "2023-10-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-pathz": {
+      "name": "openconfig-gnsi-pathz",
+      "version": "2024-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-tunnel": {
+      "name": "openconfig-if-tunnel",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-8021x": {
+      "name": "openconfig-if-8021x",
+      "version": "2020-01-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-license": {
+      "name": "openconfig-license",
+      "version": "2020-04-22",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-lldp-types": {
+      "name": "openconfig-lldp-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ptp-types": {
+      "name": "openconfig-ptp-types",
+      "version": "2024-09-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-bgp": {
+      "name": "openconfig-bgp",
+      "version": "2025-04-18",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-bgp-common-multiprotocol",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-global",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-peer-group",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-common-structure",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-neighbor",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-common",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-rib-bgp-types": {
+      "name": "openconfig-rib-bgp-types",
+      "version": "2019-03-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-interfaces": {
+      "name": "openconfig-interfaces",
+      "version": "2024-12-05",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospfv2": {
+      "name": "openconfig-ospfv2",
+      "version": "2024-06-17",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-ospfv2-lsdb",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-common",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-global",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-area",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospfv2-area-interface",
+          "version": "2024-06-17",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-if-ip-ext": {
+      "name": "openconfig-if-ip-ext",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wifi-types": {
+      "name": "openconfig-wifi-types",
+      "version": "2024-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-cpu": {
+      "name": "openconfig-platform-cpu",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-poe": {
+      "name": "openconfig-if-poe",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-oam-cfm": {
+      "name": "openconfig-oam-cfm",
+      "version": "2024-09-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-local-routing-network-instance": {
+      "name": "openconfig-local-routing-network-instance",
+      "version": "2025-07-01",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-p4rt": {
+      "name": "openconfig-p4rt",
+      "version": "2023-12-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-types": {
+      "name": "openconfig-types",
+      "version": "2024-01-31",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-vlan-types": {
+      "name": "openconfig-vlan-types",
+      "version": "2022-05-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ap-manager": {
+      "name": "openconfig-ap-manager",
+      "version": "2023-05-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-storage": {
+      "name": "openconfig-platform-storage",
+      "version": "2024-08-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-packet-match-types": {
+      "name": "openconfig-packet-match-types",
+      "version": "2023-01-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aft": {
+      "name": "openconfig-aft",
+      "version": "2025-07-17",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-aft-pf",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-ipv6",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-common",
+          "version": "2025-07-17",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-ethernet",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-ipv4",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-mpls",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aft-state-synced",
+          "version": "2025-05-15",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-relay-agent": {
+      "name": "openconfig-relay-agent",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-acctz": {
+      "name": "openconfig-gnsi-acctz",
+      "version": "2024-12-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ate-flow": {
+      "name": "openconfig-ate-flow",
+      "version": "2022-04-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls-types": {
+      "name": "openconfig-mpls-types",
+      "version": "2023-12-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-software": {
+      "name": "openconfig-platform-software",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-segment-routing-types": {
+      "name": "openconfig-segment-routing-types",
+      "version": "2020-02-04",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-policy-types": {
+      "name": "openconfig-policy-types",
+      "version": "2024-05-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-keychain-types": {
+      "name": "openconfig-keychain-types",
+      "version": "2024-08-27",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-psu": {
+      "name": "openconfig-platform-psu",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ethernet-segments": {
+      "name": "openconfig-ethernet-segments",
+      "version": "2024-09-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-local-routing": {
+      "name": "openconfig-local-routing",
+      "version": "2025-07-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aft-types": {
+      "name": "openconfig-aft-types",
+      "version": "2025-01-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-aggregate": {
+      "name": "openconfig-if-aggregate",
+      "version": "2025-04-22",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnpsi-types": {
+      "name": "openconfig-gnpsi-types",
+      "version": "2024-05-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospfv3-area-interface": {
+      "name": "openconfig-ospfv3-area-interface",
+      "version": "2025-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-vlan": {
+      "name": "openconfig-vlan",
+      "version": "2023-02-07",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-evpn": {
+      "name": "openconfig-evpn",
+      "version": "2024-08-14",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-cfm-types": {
+      "name": "openconfig-cfm-types",
+      "version": "2024-09-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-segment-routing": {
+      "name": "openconfig-segment-routing",
+      "version": "2023-08-09",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospf-types": {
+      "name": "openconfig-ospf-types",
+      "version": "2025-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wavelength-router": {
+      "name": "openconfig-wavelength-router",
+      "version": "2024-04-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-qos": {
+      "name": "openconfig-qos",
+      "version": "2023-10-13",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-qos-elements",
+          "version": "2023-10-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-qos-mem-mgmt",
+          "version": "2023-10-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-qos-interfaces",
+          "version": "2023-10-13",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-terminal-device-properties": {
+      "name": "openconfig-terminal-device-properties",
+      "version": "2024-05-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-oam": {
+      "name": "openconfig-oam",
+      "version": "2024-09-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-certz": {
+      "name": "openconfig-gnsi-certz",
+      "version": "2024-03-05",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-module-catalog": {
+      "name": "openconfig-module-catalog",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-codegen-extensions": {
+      "name": "openconfig-codegen-extensions",
+      "version": "2020-10-05",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-probes": {
+      "name": "openconfig-probes",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-sdn-ext": {
+      "name": "openconfig-if-sdn-ext",
+      "version": "2024-02-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-lacp": {
+      "name": "openconfig-lacp",
+      "version": "2024-09-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-srte-policy": {
+      "name": "openconfig-srte-policy",
+      "version": "2021-07-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-acl": {
+      "name": "openconfig-acl",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-igmp-types": {
+      "name": "openconfig-igmp-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-inet-types": {
+      "name": "openconfig-inet-types",
+      "version": "2024-01-05",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-openflow": {
+      "name": "openconfig-openflow",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-rates": {
+      "name": "openconfig-if-rates",
+      "version": "2024-04-02",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-policy-forwarding": {
+      "name": "openconfig-policy-forwarding",
+      "version": "2024-11-14",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-pf-interfaces",
+          "version": "2024-11-14",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-pf-forwarding-policies",
+          "version": "2024-11-14",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-pf-path-groups",
+          "version": "2024-11-14",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-ate-intf": {
+      "name": "openconfig-ate-intf",
+      "version": "2019-08-07",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-linecard": {
+      "name": "openconfig-platform-linecard",
+      "version": "2024-04-12",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-icmpv4-types": {
+      "name": "openconfig-icmpv4-types",
+      "version": "2023-01-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-terminal": {
+      "name": "openconfig-system-terminal",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system": {
+      "name": "openconfig-system",
+      "version": "2024-09-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-grpc-types": {
+      "name": "openconfig-grpc-types",
+      "version": "2024-05-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-evpn-types": {
+      "name": "openconfig-evpn-types",
+      "version": "2021-06-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wifi-mac": {
+      "name": "openconfig-wifi-mac",
+      "version": "2024-08-22",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wifi-phy": {
+      "name": "openconfig-wifi-phy",
+      "version": "2025-04-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-flexalgo": {
+      "name": "openconfig-flexalgo",
+      "version": "2023-05-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-icmpv6-types": {
+      "name": "openconfig-icmpv6-types",
+      "version": "2023-05-02",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-catalog-types": {
+      "name": "openconfig-catalog-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls-rsvp": {
+      "name": "openconfig-mpls-rsvp",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-telemetry-types": {
+      "name": "openconfig-telemetry-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-hashing": {
+      "name": "openconfig-hashing",
+      "version": "2023-08-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-pf-srte": {
+      "name": "openconfig-pf-srte",
+      "version": "2019-10-15",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls-ldp": {
+      "name": "openconfig-mpls-ldp",
+      "version": "2023-02-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-qos-types": {
+      "name": "openconfig-qos-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-lldp": {
+      "name": "openconfig-lldp",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-probes-types": {
+      "name": "openconfig-probes-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-pim-types": {
+      "name": "openconfig-pim-types",
+      "version": "2024-05-31",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-ethernet-ext": {
+      "name": "openconfig-if-ethernet-ext",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-bootz": {
+      "name": "openconfig-system-bootz",
+      "version": "2023-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-alarm-types": {
+      "name": "openconfig-alarm-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-fw-high-availability": {
+      "name": "openconfig-fw-high-availability",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-types": {
+      "name": "openconfig-transport-types",
+      "version": "2024-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-sampling-sflow": {
+      "name": "openconfig-sampling-sflow",
+      "version": "2025-05-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-types": {
+      "name": "openconfig-platform-types",
+      "version": "2024-11-04",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-controller-card": {
+      "name": "openconfig-platform-controller-card",
+      "version": "2024-04-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-spanning-tree-types": {
+      "name": "openconfig-spanning-tree-types",
+      "version": "2021-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aft-summary": {
+      "name": "openconfig-aft-summary",
+      "version": "2024-01-12",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-terminal-device-property-types": {
+      "name": "openconfig-terminal-device-property-types",
+      "version": "2024-05-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-gnsi-authz": {
+      "name": "openconfig-gnsi-authz",
+      "version": "2024-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-ip": {
+      "name": "openconfig-if-ip",
+      "version": "2025-06-20",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-pim": {
+      "name": "openconfig-pim",
+      "version": "2024-12-06",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-healthz": {
+      "name": "openconfig-platform-healthz",
+      "version": "2023-04-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-transceiver": {
+      "name": "openconfig-platform-transceiver",
+      "version": "2024-10-09",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-port": {
+      "name": "openconfig-platform-port",
+      "version": "2023-03-22",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-transport-line-common": {
+      "name": "openconfig-transport-line-common",
+      "version": "2019-06-03",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-grpc": {
+      "name": "openconfig-system-grpc",
+      "version": "2024-05-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-network-instance-policy": {
+      "name": "openconfig-network-instance-policy",
+      "version": "2024-09-19",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-utilization": {
+      "name": "openconfig-system-utilization",
+      "version": "2023-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-ext": {
+      "name": "openconfig-platform-ext",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-optical-attenuator": {
+      "name": "openconfig-optical-attenuator",
+      "version": "2024-07-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-bfd": {
+      "name": "openconfig-bfd",
+      "version": "2025-03-18",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-isis-policy": {
+      "name": "openconfig-isis-policy",
+      "version": "2023-11-02",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-terminal-device": {
+      "name": "openconfig-terminal-device",
+      "version": "2024-06-12",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-rsvp-sr-ext": {
+      "name": "openconfig-rsvp-sr-ext",
+      "version": "2019-07-09",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-mpls": {
+      "name": "openconfig-mpls",
+      "version": "2025-06-24",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-mpls-te",
+          "version": "2025-06-24",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-mpls-igp",
+          "version": "2025-06-24",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-mpls-static",
+          "version": "2025-06-24",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-network-instance": {
+      "name": "openconfig-network-instance",
+      "version": "2025-03-26",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-network-instance-l2",
+          "version": "2025-03-26",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-platform-integrated-circuit": {
+      "name": "openconfig-platform-integrated-circuit",
+      "version": "2022-04-20",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ap-interfaces": {
+      "name": "openconfig-ap-interfaces",
+      "version": "2023-08-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-messages": {
+      "name": "openconfig-messages",
+      "version": "2024-07-15",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-rib-bgp": {
+      "name": "openconfig-rib-bgp",
+      "version": "2022-12-20",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-rib-bgp-tables",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-rib-bgp-attributes",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-rib-bgp-shared-attributes",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-rib-bgp-table-attributes",
+          "version": "2022-12-20",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-sampling": {
+      "name": "openconfig-sampling",
+      "version": "2022-06-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-programming-errors": {
+      "name": "openconfig-programming-errors",
+      "version": "2022-10-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-ethernet": {
+      "name": "openconfig-if-ethernet",
+      "version": "2024-09-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-platform-fabric": {
+      "name": "openconfig-platform-fabric",
+      "version": "2022-07-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ospf": {
+      "name": "openconfig-ospf",
+      "version": "2025-02-13",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-ospf-area",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospf-area-interface",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospf-common",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-ospf-global",
+          "version": "2025-02-13",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-metadata": {
+      "name": "openconfig-metadata",
+      "version": "2020-08-06",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "oc-network-instance-pkg",
         "version": "1.0.0",
-        "timestamp": "2025-08-04T15:45:42.378276Z",
+        "timestamp": "2025-08-05T13:31:57.624440Z",
         "organization": "OpenConfig",
         "contact": "TODO: Add contact information",
         "description": "OpenConfig Network Instance YANG Modules",

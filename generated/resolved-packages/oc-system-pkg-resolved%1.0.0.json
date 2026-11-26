@@ -1,0 +1,132 @@
+{
+  "yangPkg": {
+    "name": "oc-system-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcSystemPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-alarms": {
+      "name": "openconfig-alarms",
+      "version": "2019-07-09",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-procmon": {
+      "name": "openconfig-procmon",
+      "version": "2019-03-15",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-logging": {
+      "name": "openconfig-system-logging",
+      "version": "2024-08-20",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-license": {
+      "name": "openconfig-license",
+      "version": "2020-04-22",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-hashing": {
+      "name": "openconfig-hashing",
+      "version": "2023-08-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-grpc": {
+      "name": "openconfig-system-grpc",
+      "version": "2024-05-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-utilization": {
+      "name": "openconfig-system-utilization",
+      "version": "2023-02-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-messages": {
+      "name": "openconfig-messages",
+      "version": "2024-07-15",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-controlplane": {
+      "name": "openconfig-system-controlplane",
+      "version": "2023-03-03",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aaa-types": {
+      "name": "openconfig-aaa-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-aaa": {
+      "name": "openconfig-aaa",
+      "version": "2022-07-29",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-aaa-tacacs",
+          "version": "2022-07-29",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-aaa-radius",
+          "version": "2022-07-29",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-system": {
+      "name": "openconfig-system",
+      "version": "2024-09-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-terminal": {
+      "name": "openconfig-system-terminal",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-system-bootz": {
+      "name": "openconfig-system-bootz",
+      "version": "2023-06-16",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-alarm-types": {
+      "name": "openconfig-alarm-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

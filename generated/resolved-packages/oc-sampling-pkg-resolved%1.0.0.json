@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-sampling-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcSamplingPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-sampling-sflow": {
+      "name": "openconfig-sampling-sflow",
+      "version": "2025-05-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-sampling": {
+      "name": "openconfig-sampling",
+      "version": "2022-06-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

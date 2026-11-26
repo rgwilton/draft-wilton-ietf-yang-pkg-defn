@@ -1,0 +1,85 @@
+{
+  "yangPkg": {
+    "name": "oc-bgp-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcBgpPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-bgp-policy": {
+      "name": "openconfig-bgp-policy",
+      "version": "2024-11-13",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-bgp-types": {
+      "name": "openconfig-bgp-types",
+      "version": "2024-09-06",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-bgp-errors",
+          "version": "2024-09-06",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    },
+    "openconfig-bgp": {
+      "name": "openconfig-bgp",
+      "version": "2025-04-18",
+      "location": [
+        ""
+      ],
+      "submodule": [
+        {
+          "name": "openconfig-bgp-common-multiprotocol",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-global",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-peer-group",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-common-structure",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-neighbor",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        },
+        {
+          "name": "openconfig-bgp-common",
+          "version": "2025-04-18",
+          "location": [
+            ""
+          ]
+        }
+      ]
+    }
+  }
+}

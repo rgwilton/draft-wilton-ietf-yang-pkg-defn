@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-keychain-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcKeychainPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-keychain": {
+      "name": "openconfig-keychain",
+      "version": "2024-05-30",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-keychain-types": {
+      "name": "openconfig-keychain-types",
+      "version": "2024-08-27",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

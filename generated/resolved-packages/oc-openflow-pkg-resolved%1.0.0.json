@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-openflow-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcOpenflowPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-openflow-types": {
+      "name": "openconfig-openflow-types",
+      "version": "2022-05-24",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-openflow": {
+      "name": "openconfig-openflow",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-p4rt-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcP4rtPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-p4rt": {
+      "name": "openconfig-p4rt",
+      "version": "2023-12-13",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-ate-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcAtePkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-ate-flow": {
+      "name": "openconfig-ate-flow",
+      "version": "2022-04-29",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ate-intf": {
+      "name": "openconfig-ate-intf",
+      "version": "2019-08-07",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

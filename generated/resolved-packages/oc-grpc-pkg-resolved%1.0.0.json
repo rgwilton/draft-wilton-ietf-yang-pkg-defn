@@ -1,0 +1,18 @@
+{
+  "yangPkg": {
+    "name": "oc-grpc-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcGrpcPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-grpc-types": {
+      "name": "openconfig-grpc-types",
+      "version": "2024-05-29",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

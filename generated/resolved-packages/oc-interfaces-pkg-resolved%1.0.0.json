@@ -1,0 +1,88 @@
+{
+  "yangPkg": {
+    "name": "oc-interfaces-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcInterfacesPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-if-ip-ext": {
+      "name": "openconfig-if-ip-ext",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-poe": {
+      "name": "openconfig-if-poe",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-aggregate": {
+      "name": "openconfig-if-aggregate",
+      "version": "2025-04-22",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-sdn-ext": {
+      "name": "openconfig-if-sdn-ext",
+      "version": "2024-02-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-rates": {
+      "name": "openconfig-if-rates",
+      "version": "2024-04-02",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-ethernet-ext": {
+      "name": "openconfig-if-ethernet-ext",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-ip": {
+      "name": "openconfig-if-ip",
+      "version": "2025-06-20",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-ethernet": {
+      "name": "openconfig-if-ethernet",
+      "version": "2024-09-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-tunnel": {
+      "name": "openconfig-if-tunnel",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-if-8021x": {
+      "name": "openconfig-if-8021x",
+      "version": "2020-01-28",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-interfaces": {
+      "name": "openconfig-interfaces",
+      "version": "2024-12-05",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

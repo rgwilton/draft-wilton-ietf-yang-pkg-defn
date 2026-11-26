@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-local-routing-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcLocalRoutingPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-local-routing-network-instance": {
+      "name": "openconfig-local-routing-network-instance",
+      "version": "2025-07-01",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-local-routing": {
+      "name": "openconfig-local-routing",
+      "version": "2025-07-29",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

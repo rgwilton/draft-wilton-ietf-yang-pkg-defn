@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-policy-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcPolicyPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-routing-policy": {
+      "name": "openconfig-routing-policy",
+      "version": "2024-11-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-policy-types": {
+      "name": "openconfig-policy-types",
+      "version": "2024-05-14",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "yangPkg": {
+    "name": "oc-oam-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcOamPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-oam-cfm": {
+      "name": "openconfig-oam-cfm",
+      "version": "2024-09-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-cfm-types": {
+      "name": "openconfig-cfm-types",
+      "version": "2024-09-11",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-oam": {
+      "name": "openconfig-oam",
+      "version": "2024-09-11",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

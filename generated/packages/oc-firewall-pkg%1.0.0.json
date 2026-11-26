@@ -6,7 +6,7 @@
       "ietf-yang-package-instance:package": {
         "name": "oc-firewall-pkg",
         "version": "1.0.0",
-        "timestamp": "2025-08-04T15:45:42.328349Z",
+        "timestamp": "2025-08-05T13:31:57.611459Z",
         "organization": "OpenConfig",
         "contact": "TODO: Add contact information",
         "description": "OpenConfig Firewall YANG Modules",

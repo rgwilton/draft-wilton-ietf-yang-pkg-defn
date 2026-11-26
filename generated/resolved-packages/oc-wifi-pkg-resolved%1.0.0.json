@@ -1,0 +1,53 @@
+{
+  "yangPkg": {
+    "name": "oc-wifi-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcWifiPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-access-points": {
+      "name": "openconfig-access-points",
+      "version": "2023-06-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wifi-types": {
+      "name": "openconfig-wifi-types",
+      "version": "2024-04-25",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ap-manager": {
+      "name": "openconfig-ap-manager",
+      "version": "2023-05-26",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ap-interfaces": {
+      "name": "openconfig-ap-interfaces",
+      "version": "2023-08-10",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wifi-phy": {
+      "name": "openconfig-wifi-phy",
+      "version": "2025-04-08",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-wifi-mac": {
+      "name": "openconfig-wifi-mac",
+      "version": "2024-08-22",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

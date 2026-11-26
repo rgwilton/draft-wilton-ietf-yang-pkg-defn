@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-lldp-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcLldpPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-lldp-types": {
+      "name": "openconfig-lldp-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-lldp": {
+      "name": "openconfig-lldp",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

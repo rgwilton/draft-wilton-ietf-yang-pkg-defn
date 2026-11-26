@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-ptp-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcPtpPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-ptp": {
+      "name": "openconfig-ptp",
+      "version": "2024-09-17",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-ptp-types": {
+      "name": "openconfig-ptp-types",
+      "version": "2024-09-17",
+      "location": [
+        ""
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "yangPkg": {
+    "name": "oc-telemetry-pkg",
+    "version": "1.0.0",
+    "location": [
+      "file:///Users/rwilton/git/netmod-wg/draft-wilton-ietf-yang-pkg-defns/out/OcTelemetryPkg/makePackage.dest/yang-pkg.json"
+    ]
+  },
+  "modules": {
+    "openconfig-telemetry": {
+      "name": "openconfig-telemetry",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    },
+    "openconfig-telemetry-types": {
+      "name": "openconfig-telemetry-types",
+      "version": "2018-11-21",
+      "location": [
+        ""
+      ]
+    }
+  }
+}
